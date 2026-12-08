@@ -1,5 +1,2 @@
 # test-repo
-ffabcmadcn
-
-fvw
-sc
+hello world
